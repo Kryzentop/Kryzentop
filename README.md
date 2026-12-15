@@ -15,7 +15,6 @@
 | Project | Stack | Description |
 | :--- | :--- | :--- |
 | **[DynamicIsland](https://github.com/Kryzentop/DynamicIsland)** | `Swift` `SwiftUI` `AppKit` `Core Audio` | Native Dynamic Island for notched MacBooks — Now Playing with real-time FFT audio equalizer, Liquid Glass lock-screen player, volume/brightness HUD, AirDrop file shelf, clipboard history & AirPods battery popup. |
-| **[zero-piege](https://github.com/Kryzentop/zero-piege)** | `HTML` `CSS` `Web` | Official landing & legal web pages built for the *Zéro Piège* YouTube channel. |
 
 <br />
 

@@ -142,7 +142,7 @@
 
   <text x="372" y="301" class="mono key">Shipping</text>
   <text x="478" y="301" class="mono colon">:</text>
-  <text x="494" y="301" class="mono"><tspan class="val-orange">DynamicIsland</tspan><tspan class="val-muted"> (macOS) · zero-piege</tspan></text>
+  <text x="494" y="301" class="mono"><tspan class="val-orange">DynamicIsland</tspan><tspan class="val-muted"> · native macOS app (Swift)</tspan></text>
 
   <!-- Telemetry Section Divider -->
   <text x="372" y="332" class="mono section-label">GITHUB TELEMETRY</text>
@@ -159,7 +159,7 @@
   <text x="372" y="379" class="mono key-alt">Activity</text>
   <text x="478" y="379" class="mono colon">:</text>
   <text x="494" y="379" class="mono">
-    <tspan id="stat-contributions" class="val-green">332</tspan>
+    <tspan id="stat-contributions" class="val-green">334</tspan>
     <tspan class="val"> contributions </tspan>
     <tspan class="val-muted">(last 12 months)</tspan>
   </text>
@@ -167,9 +167,9 @@
   <text x="372" y="402" class="mono key-alt">Stars</text>
   <text x="478" y="402" class="mono colon">:</text>
   <text x="494" y="402" class="mono">
-    <tspan id="stat-stars-earned" class="val">2</tspan>
+    <tspan id="stat-stars-earned" class="val">12</tspan>
     <tspan class="val-muted"> earned · </tspan>
-    <tspan id="stat-starred" class="val">39</tspan>
+    <tspan id="stat-starred" class="val">49</tspan>
     <tspan class="val-muted"> starred · since Feb 2022</tspan>
   </text>
 
