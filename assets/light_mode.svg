@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="472" viewBox="0 0 980 472" fill="none" role="img" aria-label="Edgar (Kryzentop) terminal developer profile">
+  <style>
+    .mono {
+      font-family: ui-monospace, "SF Mono", "JetBrains Mono", "Fira Code", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+    .title { font-size: 12px; fill: #57606a; font-weight: 500; }
+    .tag { font-size: 11px; fill: #6e7781; }
+    .prompt-arrow { font-size: 13.5px; fill: #1a7f37; font-weight: 700; }
+    .prompt-cmd { font-size: 13.5px; fill: #1f2328; }
+    .prompt-flag { font-size: 13.5px; fill: #0969da; }
+    .ascii-1 { font-size: 13px; fill: #0969da; font-weight: 700; }
+    .ascii-2 { font-size: 13px; fill: #218bff; font-weight: 700; }
+    .ascii-3 { font-size: 13px; fill: #8250df; font-weight: 700; }
+    .ascii-4 { font-size: 13px; fill: #6639ba; font-weight: 700; }
+    .ascii-5 { font-size: 13px; fill: #1a7f37; font-weight: 700; }
+    .ascii-6 { font-size: 13px; fill: #116329; font-weight: 700; }
+    .mini-cmd { font-size: 12px; fill: #57606a; }
+    .mini-val { font-size: 12px; fill: #1f2328; }
+    .mini-accent { font-size: 12px; fill: #1a7f37; }
+    .user-name { font-size: 15px; fill: #0969da; font-weight: 700; }
+    .user-at { font-size: 15px; fill: #656d76; font-weight: 600; }
+    .user-host { font-size: 15px; fill: #8250df; font-weight: 700; }
+    .key { font-size: 13.5px; fill: #0969da; font-weight: 700; }
+    .key-alt { font-size: 13.5px; fill: #8250df; font-weight: 700; }
+    .colon { font-size: 13.5px; fill: #8c959f; }
+    .val { font-size: 13.5px; fill: #1f2328; }
+    .val-muted { font-size: 13.5px; fill: #656d76; }
+    .val-green { font-size: 13.5px; fill: #1a7f37; font-weight: 600; }
+    .val-orange { font-size: 13.5px; fill: #bc4c00; font-weight: 600; }
+    .section-label { font-size: 11.5px; fill: #57606a; font-weight: 600; letter-spacing: 0.8px; }
+    .footer-note { font-size: 11px; fill: #8c959f; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .cursor { animation: blink 1.15s infinite; fill: #1a7f37; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .dot-live { animation: pulse 2.2s ease-in-out infinite; fill: #1a7f37; }
+  </style>
+
+  <!-- Outer Terminal Window -->
+  <rect x="1" y="1" width="978" height="470" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+
+  <!-- macOS Titlebar -->
+  <path d="M13 1.6H967C973.3 1.6 978.4 6.7 978.4 13V37H1.6V13C1.6 6.7 6.7 1.6 13 1.6Z" fill="#f6f8fa"/>
+  <line x1="1" y1="37" x2="979" y2="37" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Traffic Lights -->
+  <circle cx="22" cy="19" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="19" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="19" r="5.5" fill="#27c93f"/>
+
+  <!-- Titlebar Text -->
+  <text x="490" y="23" text-anchor="middle" class="mono title">edgar@kryzentop — zsh — neofetch</text>
+  <text x="956" y="23" text-anchor="end" class="mono tag">macos · arm64</text>
+
+  <!-- Command Line -->
+  <text x="26" y="65" class="mono">
+    <tspan class="prompt-arrow">❯</tspan>
+    <tspan class="prompt-cmd"> neofetch </tspan>
+    <tspan class="prompt-flag">--profile</tspan>
+    <tspan class="prompt-cmd"> kryzentop</tspan>
+  </text>
+
+  <!-- Left Pane: Terminal Identity Card -->
+  <rect x="26" y="84" width="316" height="362" rx="10" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+  <rect x="26" y="84" width="316" height="28" rx="10" fill="#eef1f5"/>
+  <rect x="26" y="102" width="316" height="10" fill="#eef1f5"/>
+  <line x1="26" y1="112" x2="342" y2="112" stroke="#d8dee4" stroke-width="1"/>
+  <circle cx="42" cy="98" r="3.5" class="dot-live"/>
+  <text x="54" y="102" class="mono tag">~/kryzentop — active</text>
+
+  <!-- ASCII Art: KRYZ -->
+  <text x="92" y="148" class="mono ascii-1" xml:space="preserve"> _  __                 </text>
+  <text x="92" y="165" class="mono ascii-2" xml:space="preserve">| |/ /_ __ _   _ ____  </text>
+  <text x="92" y="182" class="mono ascii-3" xml:space="preserve">| ' /| '__| | | |_  /  </text>
+  <text x="92" y="199" class="mono ascii-4" xml:space="preserve">| . \| |  | |_| |/ /   </text>
+  <text x="92" y="216" class="mono ascii-5" xml:space="preserve">|_|\_\_|   \__, /___|  </text>
+  <text x="92" y="233" class="mono ascii-6" xml:space="preserve">           |___/       </text>
+
+  <line x1="46" y1="252" x2="322" y2="252" stroke="#d8dee4" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <!-- Left Mini Shell Readout -->
+  <text x="46" y="278" class="mono">
+    <tspan class="prompt-arrow" font-size="12">$</tspan>
+    <tspan class="mini-cmd"> whoami</tspan>
+  </text>
+  <text x="46" y="297" class="mono mini-val">edgar // software developer</text>
+
+  <text x="46" y="324" class="mono">
+    <tspan class="prompt-arrow" font-size="12">$</tspan>
+    <tspan class="mini-cmd"> echo $FOCUS</tspan>
+  </text>
+  <text x="46" y="343" class="mono mini-val">macOS · Web · Backend · AI</text>
+
+  <text x="46" y="370" class="mono">
+    <tspan class="prompt-arrow" font-size="12">$</tspan>
+    <tspan class="mini-cmd"> git status -s</tspan>
+  </text>
+  <text x="46" y="389" class="mono" xml:space="preserve"><tspan fill="#bc4c00" font-size="12" font-weight="700">M</tspan><tspan class="mini-accent">  building cool things...</tspan></text>
+
+  <text x="46" y="423" class="mono">
+    <tspan class="prompt-arrow" font-size="12">❯</tspan>
+  </text>
+  <rect x="59" y="411" width="7.5" height="14" rx="1.5" class="cursor"/>
+
+  <!-- Right Pane: Neofetch System & Telemetry -->
+  <text x="372" y="103" class="mono"><tspan class="user-name">edgar</tspan><tspan class="user-at">@</tspan><tspan class="user-host">kryzentop</tspan></text>
+  <line x1="372" y1="115" x2="954" y2="115" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Specs Rows -->
+  <text x="372" y="140" class="mono key">OS</text>
+  <text x="478" y="140" class="mono colon">:</text>
+  <text x="494" y="140" class="mono val">macOS (Apple Silicon)</text>
+
+  <text x="372" y="163" class="mono key">Role</text>
+  <text x="478" y="163" class="mono colon">:</text>
+  <text x="494" y="163" class="mono val">Full-Stack &amp; Apple Platforms Developer</text>
+
+  <text x="372" y="186" class="mono key">Languages</text>
+  <text x="478" y="186" class="mono colon">:</text>
+  <text x="494" y="186" class="mono val">Swift · TypeScript · Python · JS · Obj-C</text>
+
+  <text x="372" y="209" class="mono key">Apple</text>
+  <text x="478" y="209" class="mono colon">:</text>
+  <text x="494" y="209" class="mono val">SwiftUI · AppKit · Core Audio · macOS Native</text>
+
+  <text x="372" y="232" class="mono key">Web</text>
+  <text x="478" y="232" class="mono colon">:</text>
+  <text x="494" y="232" class="mono val">React · Next.js · HTML5 · CSS3 · Tailwind</text>
+
+  <text x="372" y="255" class="mono key">Backend</text>
+  <text x="478" y="255" class="mono colon">:</text>
+  <text x="494" y="255" class="mono val">Node.js · REST APIs · SQL / NoSQL · Auth</text>
+
+  <text x="372" y="278" class="mono key">AI &amp; Auto</text>
+  <text x="478" y="278" class="mono colon">:</text>
+  <text x="494" y="278" class="mono val">Python Scripts · AI Agents · Tooling</text>
+
+  <text x="372" y="301" class="mono key">Shipping</text>
+  <text x="478" y="301" class="mono colon">:</text>
+  <text x="494" y="301" class="mono"><tspan class="val-orange">DynamicIsland</tspan><tspan class="val-muted"> (macOS) · zero-piege</tspan></text>
+
+  <!-- Telemetry Section Divider -->
+  <text x="372" y="332" class="mono section-label">GITHUB TELEMETRY</text>
+  <line x1="504" y1="328" x2="954" y2="328" stroke="#d8dee4" stroke-width="1"/>
+
+  <text x="372" y="356" class="mono key-alt">Repos</text>
+  <text x="478" y="356" class="mono colon">:</text>
+  <text x="494" y="356" class="mono">
+    <tspan id="stat-repos-total" class="val-green">19</tspan>
+    <tspan class="val"> total </tspan>
+    <tspan id="stat-repos-detail" class="val-muted">(3 public · 16 private)</tspan>
+  </text>
+
+  <text x="372" y="379" class="mono key-alt">Activity</text>
+  <text x="478" y="379" class="mono colon">:</text>
+  <text x="494" y="379" class="mono">
+    <tspan id="stat-contributions" class="val-green">332</tspan>
+    <tspan class="val"> contributions </tspan>
+    <tspan class="val-muted">(last 12 months)</tspan>
+  </text>
+
+  <text x="372" y="402" class="mono key-alt">Stars</text>
+  <text x="478" y="402" class="mono colon">:</text>
+  <text x="494" y="402" class="mono">
+    <tspan id="stat-stars-earned" class="val">2</tspan>
+    <tspan class="val-muted"> earned · </tspan>
+    <tspan id="stat-starred" class="val">39</tspan>
+    <tspan class="val-muted"> starred · since Feb 2022</tspan>
+  </text>
+
+  <!-- Neofetch ANSI Color Swatches -->
+  <g transform="translate(372, 428)">
+    <rect x="0"   y="0" width="24" height="14" rx="3" fill="#1f2328"/>
+    <rect x="30"  y="0" width="24" height="14" rx="3" fill="#cf222e"/>
+    <rect x="60"  y="0" width="24" height="14" rx="3" fill="#1a7f37"/>
+    <rect x="90"  y="0" width="24" height="14" rx="3" fill="#9a6700"/>
+    <rect x="120" y="0" width="24" height="14" rx="3" fill="#0969da"/>
+    <rect x="150" y="0" width="24" height="14" rx="3" fill="#8250df"/>
+    <rect x="180" y="0" width="24" height="14" rx="3" fill="#1b7c83"/>
+    <rect x="210" y="0" width="24" height="14" rx="3" fill="#d0d7de"/>
+  </g>
+  <text x="954" y="439" text-anchor="end" class="mono footer-note">github.com/Kryzentop</text>
+</svg>
