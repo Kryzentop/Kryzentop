@@ -142,7 +142,7 @@
 
   <text x="372" y="301" class="mono key">Shipping</text>
   <text x="478" y="301" class="mono colon">:</text>
-  <text x="494" y="301" class="mono"><tspan class="val-orange">DynamicIsland</tspan><tspan class="val-muted"> · native macOS app (Swift)</tspan></text>
+  <text x="494" y="301" class="mono"><tspan class="val-orange">DynamicIsland</tspan><tspan class="val-muted"> · WhisperKey · AirBridge · ClipSync</tspan></text>
 
   <!-- Telemetry Section Divider -->
   <text x="372" y="332" class="mono section-label">GITHUB TELEMETRY</text>
@@ -151,15 +151,15 @@
   <text x="372" y="356" class="mono key-alt">Repos</text>
   <text x="478" y="356" class="mono colon">:</text>
   <text x="494" y="356" class="mono">
-    <tspan id="stat-repos-total" class="val-green">19</tspan>
+    <tspan id="stat-repos-total" class="val-green">25</tspan>
     <tspan class="val"> total </tspan>
-    <tspan id="stat-repos-detail" class="val-muted">(3 public · 16 private)</tspan>
+    <tspan id="stat-repos-detail" class="val-muted">(9 public · 16 private)</tspan>
   </text>
 
   <text x="372" y="379" class="mono key-alt">Activity</text>
   <text x="478" y="379" class="mono colon">:</text>
   <text x="494" y="379" class="mono">
-    <tspan id="stat-contributions" class="val-green">334</tspan>
+    <tspan id="stat-contributions" class="val-green">348</tspan>
     <tspan class="val"> contributions </tspan>
     <tspan class="val-muted">(last 12 months)</tspan>
   </text>
