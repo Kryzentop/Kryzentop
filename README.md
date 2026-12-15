@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://github.com/Kryzentop">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/dark_mode.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/light_mode.svg" />
-      <img alt="Edgar (Kryzentop) — Terminal Developer Profile" src="./assets/dark_mode.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/dark_mode.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/light_mode.svg?v=2" />
+      <img alt="Edgar (Kryzentop) — Terminal Developer Profile" src="./assets/dark_mode.svg?v=2" width="100%" />
     </picture>
   </a>
 </div>
