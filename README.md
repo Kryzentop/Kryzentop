@@ -56,5 +56,15 @@ ai_automation:   [Python, AI Agents, Ollama / Local LLMs, OCR, CLI Tooling]
 <br />
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kryzentop/Kryzentop/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kryzentop/Kryzentop/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Kryzentop/Kryzentop/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
   <sub><code>$ exit 0  //  built with native SVGs · auto-synced via GitHub Actions</code></sub>
 </div>
