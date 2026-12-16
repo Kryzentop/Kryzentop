@@ -151,15 +151,15 @@
   <text x="372" y="356" class="mono key-alt">Repos</text>
   <text x="478" y="356" class="mono colon">:</text>
   <text x="494" y="356" class="mono">
-    <tspan id="stat-repos-total" class="val-green">26</tspan>
+    <tspan id="stat-repos-total" class="val-green">12</tspan>
     <tspan class="val"> total </tspan>
-    <tspan id="stat-repos-detail" class="val-muted">(10 public · 16 private)</tspan>
+    <tspan id="stat-repos-detail" class="val-muted">(12 public · 0 private)</tspan>
   </text>
 
   <text x="372" y="379" class="mono key-alt">Activity</text>
   <text x="478" y="379" class="mono colon">:</text>
   <text x="494" y="379" class="mono">
-    <tspan id="stat-contributions" class="val-green">369</tspan>
+    <tspan id="stat-contributions" class="val-green">405</tspan>
     <tspan class="val"> contributions </tspan>
     <tspan class="val-muted">(last 12 months)</tspan>
   </text>
@@ -167,9 +167,9 @@
   <text x="372" y="402" class="mono key-alt">Stars</text>
   <text x="478" y="402" class="mono colon">:</text>
   <text x="494" y="402" class="mono">
-    <tspan id="stat-stars-earned" class="val">17</tspan>
+    <tspan id="stat-stars-earned" class="val">7</tspan>
     <tspan class="val-muted"> earned · </tspan>
-    <tspan id="stat-starred" class="val">54</tspan>
+    <tspan id="stat-starred" class="val">44</tspan>
     <tspan class="val-muted"> starred · since Feb 2022</tspan>
   </text>
 
