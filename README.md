@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://kryzentop.github.io"><img src="https://img.shields.io/badge/Portfolio-kryzentop.github.io-161b22?style=flat-square&logo=safari&logoColor=79c0ff" alt="Portfolio kryzentop.github.io" /></a>
-  <a href="https://github.com/Kryzentop/DynamicIsland/releases/latest"><img src="https://img.shields.io/badge/DynamicIsland-v1.0.0-161b22?style=flat-square&logo=apple&logoColor=ff7b72" alt="DynamicIsland v1.0.0" /></a>
+  <a href="https://github.com/Kryzentop/DynamicIsland/releases/latest"><img src="https://img.shields.io/badge/DynamicIsland-v2.0.0-161b22?style=flat-square&logo=apple&logoColor=ff7b72" alt="DynamicIsland v2.0.0" /></a>
   <a href="https://github.com/Kryzentop/WhisperKey/releases/latest"><img src="https://img.shields.io/badge/WhisperKey-v1.0.0-161b22?style=flat-square&logo=swift&logoColor=F05138" alt="WhisperKey v1.0.0" /></a>
   <a href="https://github.com/Kryzentop/AirBridge/releases/latest"><img src="https://img.shields.io/badge/AirBridge-v1.0.0-161b22?style=flat-square&logo=apple&logoColor=3fb950" alt="AirBridge v1.0.0" /></a>
 </p>
