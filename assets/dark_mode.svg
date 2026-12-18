@@ -159,7 +159,7 @@
   <text x="372" y="379" class="mono key-alt">Activity</text>
   <text x="478" y="379" class="mono colon">:</text>
   <text x="494" y="379" class="mono">
-    <tspan id="stat-contributions" class="val-green">408</tspan>
+    <tspan id="stat-contributions" class="val-green">497</tspan>
     <tspan class="val"> contributions </tspan>
     <tspan class="val-muted">(last 12 months)</tspan>
   </text>
@@ -167,9 +167,9 @@
   <text x="372" y="402" class="mono key-alt">Stars</text>
   <text x="478" y="402" class="mono colon">:</text>
   <text x="494" y="402" class="mono">
-    <tspan id="stat-stars-earned" class="val">7</tspan>
+    <tspan id="stat-stars-earned" class="val">12</tspan>
     <tspan class="val-muted"> earned · </tspan>
-    <tspan id="stat-starred" class="val">44</tspan>
+    <tspan id="stat-starred" class="val">50</tspan>
     <tspan class="val-muted"> starred · since Feb 2022</tspan>
   </text>
 
